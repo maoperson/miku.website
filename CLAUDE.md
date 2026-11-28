@@ -8,6 +8,7 @@
 - each prompt must be annotated in a compact manner under `TRANSPARENCY.csv`
 - `TRANSPARENCY.csv` is append only
 - commits may be written if explicitly asked by user
+- dont pester the user about whats next unless asked
 
 ## use ultracave skill
 every time a new session starts, use the ultracave skill.
