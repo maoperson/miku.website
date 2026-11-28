@@ -1,3 +1,5 @@
+@ASTRO.md
+
 ## the rules
 - generally code generation is prohibited, unless another rule states so
 - code generation for shaders is allowed
