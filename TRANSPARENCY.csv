@@ -1,1 +1,3 @@
 task,scope,code
+review CLAUDE.md clarity,none (read-only),no
+re-review CLAUDE.md; activate ultracave,TRANSPARENCY.csv,no
