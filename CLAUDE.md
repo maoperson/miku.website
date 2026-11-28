@@ -7,6 +7,7 @@
 - file content edits are prohibited, unless it regards shaders or a `HANDOFF.md`
 - each prompt must be annotated in a compact manner under `TRANSPARENCY.csv`
 - `TRANSPARENCY.csv` is append only
+- commits may be written if explicitly asked by user
 
 ## use ultracave skill
 every time a new session starts, use the ultracave skill.
