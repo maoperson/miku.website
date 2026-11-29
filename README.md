@@ -12,16 +12,17 @@ read [[CLAUDE.md]]
 - miku says trans rights!
 
 ## rss
-- dotmeow.org project
-- valorant game updates and leaks
-- hackernews
-- this week in rust
-- bytecode alliance blog
-- archlinux news
-- cachyos
+- https://hachyderm.io/@dotmeow.rss
+- https://hackernewsrss.com/feed.xml
+- https://this-week-in-rust.org/rss.xml
+- https://archlinux.org/feeds/packages/x86_64/
 - https://rss.dw.com/rdf/rss-en-ger
 - https://rss.dw.com/rdf/rss-en-eu
 - https://rss.arxiv.org/rss/gr-qc+cs.GT
+- https://bsky.app/profile/euronews.com/rss
+- https://bsky.app/profile/english.lemonde.fr/rss
+- https://bsky.app/profile/valorantnews.bsky.social/rss
+- https://bsky.app/profile/kwiozsn.bsky.social/rss
 
 ## inspiration
 - https://rice.place/home.html
