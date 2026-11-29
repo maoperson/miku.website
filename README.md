@@ -10,6 +10,7 @@ read [[CLAUDE.md]]
 - text, lines, shaders and 88x31 only
 - rss feed regarding news _I_ find necessary
 - miku says trans rights!
+- (silent) now playing, which fetches a random song from my soundcloud likes (cached)
 
 ## rss
 - https://hachyderm.io/@dotmeow.rss
