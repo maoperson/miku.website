@@ -14,5 +14,8 @@
   "dependencies": {
     "astro": "^7.4.13",
     "sass": "^1.108.2"
+  },
+  "exports": {
+    ".": "./index.astro"
   }
 }
