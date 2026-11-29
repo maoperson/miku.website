@@ -1,3 +1,5 @@
 task,scope,code
 review CLAUDE.md clarity,none (read-only),no
 re-review CLAUDE.md; activate ultracave,TRANSPARENCY.csv,no
+explain astro file reading/json import/ts usage,TRANSPARENCY.csv,no
+json import semantics; std vs 3rd-party libs,TRANSPARENCY.csv,no
