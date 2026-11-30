@@ -11,6 +11,7 @@ read [[CLAUDE.md]]
 - rss feed regarding news _I_ find necessary
 - miku says trans rights!
 - (silent) now playing, which fetches a random song from my soundcloud likes (cached)
+- the least amount of client side javascript used; clients should fully work without javascript (use SSR)
 
 ## rss
 - https://hachyderm.io/@dotmeow.rss
@@ -24,6 +25,11 @@ read [[CLAUDE.md]]
 - https://bsky.app/profile/english.lemonde.fr/rss
 - https://bsky.app/profile/valorantnews.bsky.social/rss
 - https://bsky.app/profile/kwiozsn.bsky.social/rss
+
+## splits
+### client side (not user specific)
+### server side (user specific (like cookies, session or steam oid))
+- motd
 
 ## inspiration
 - https://rice.place/home.html

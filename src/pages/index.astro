@@ -1,8 +1,8 @@
 ---
 import motd from '../data/motd.json';
 
+export const prerender = false;
 const i: number = Math.floor(Math.random() * motd.length);
-console.log(i);
 const msg: string = motd.at(i)!;
 ---
 
