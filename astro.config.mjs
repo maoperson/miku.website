@@ -1,5 +1,5 @@
 // @ts-check
-import { defineConfig } from 'astro/config';
+import { defineConfig, fontProviders } from 'astro/config';
 
 import cloudflare from '@astrojs/cloudflare';
 
@@ -7,5 +7,31 @@ import cloudflare from '@astrojs/cloudflare';
 export default defineConfig({
   site: 'https://miku.website',
   base: '/',
-  adapter: cloudflare()
+  adapter: cloudflare(),
+  fonts: [
+    {
+      name: "PixelCode",
+      cssVariable: "--font-pixelcode",
+      provider: fontProviders.local(),
+      options: {
+        variants: [
+          {
+            src: ["./src/assets/fonts/pixelcode.ttf"]
+          }
+        ]
+      }
+    },
+    {
+      name: "Unifont",
+      cssVariable: "--font-unifont",
+      provider: fontProviders.local(),
+      options: {
+        variants: [
+          {
+            src: ["./src/assets/fonts/unifont.otf"]
+          }
+        ]
+      }
+    }
+  ]
 });
