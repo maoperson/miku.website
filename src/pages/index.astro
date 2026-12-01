@@ -1,9 +1,14 @@
 ---
-import motd from '../data/motd.json';
+import motd from "../code/motd";
+import update_query from "../code/update_query";
 
 export const prerender = false;
-const i: number = Math.floor(Math.random() * motd.length);
-const msg: string = motd.at(i)!;
+
+let r = update_query(Astro);
+if (r) { return r }
+let url = new URL(Astro.url);
+const { theme = url.searchParams.get("t") as string } = Astro.props;
+const themes = import.meta.glob("../themes/*.css", { eager: true, import: "default", query: "?url" });
 ---
 
 <html lang="en">
@@ -17,10 +22,14 @@ const msg: string = motd.at(i)!;
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
 
+		<link rel="stylesheet" href={themes[`../themes/${theme}.css`]} />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 
-		<title>{msg}</title>
+		<title>{motd}</title>
+		<style>
+		    html { background-color: var(--c-100); }
+		</style>
 	</head>
 	<body>
 		<h1>Astro</h1>

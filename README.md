@@ -5,6 +5,9 @@
 ## ai policy
 read [[CLAUDE.md]]
 
+## guide
+- css themes: each css file is a complete theme set, which replaces colors and behavior of default elements
+
 ## goals
 - a basic landing page in style of old web
 - text, lines, shaders and 88x31 only
@@ -12,6 +15,8 @@ read [[CLAUDE.md]]
 - miku says trans rights!
 - (silent) now playing, which fetches a random song from my soundcloud likes (cached)
 - the least amount of client side javascript used; clients should fully work without javascript (use SSR)
+- miku cursor
+- book of friends: steam oid sign in, create ur own friend entry in form of a md preset doc; steam acc level must be above 30
 
 ## rss
 - https://hachyderm.io/@dotmeow.rss
@@ -27,7 +32,8 @@ read [[CLAUDE.md]]
 - https://bsky.app/profile/kwiozsn.bsky.social/rss
 
 ## splits
-### client side (not user specific)
+### client side (not user specific; client side js)
+- miku cursor
 ### server side (user specific (like cookies, session or steam oid))
 - motd
 
@@ -35,4 +41,5 @@ read [[CLAUDE.md]]
 - https://rice.place/home.html
 - https://dyl.blue/
 - https://leash.me/
+- https://kuvii.me/
 - https://nukochannel.neocities.org/

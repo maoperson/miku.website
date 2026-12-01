@@ -4,3 +4,10 @@ re-review CLAUDE.md; activate ultracave,TRANSPARENCY.csv,no
 explain astro file reading/json import/ts usage,TRANSPARENCY.csv,no
 json import semantics; std vs 3rd-party libs,TRANSPARENCY.csv,no
 explain motd title baked on cloudflare (prerender),TRANSPARENCY.csv,no
+index.astro private fn vs export const semantics,TRANSPARENCY.csv,no
+theme stylesheet import static vs dynamic,TRANSPARENCY.csv,no
+explain vite ?url import query,TRANSPARENCY.csv,no
+docs for url queries; astro vs vite docs scope,TRANSPARENCY.csv,no
+mdn refs read/write current url params,TRANSPARENCY.csv,no
+explain import.meta.glob eager/import/query options,TRANSPARENCY.csv,no
+window/location undefined: server vs client scope,TRANSPARENCY.csv,no
