@@ -1,6 +1,7 @@
 ---
 import motd from "../code/motd";
 import update_query from "../code/update_query";
+import Panel from "../layouts/panel.astro";
 
 export const prerender = false;
 
@@ -27,11 +28,11 @@ const themes = import.meta.glob("../themes/*.css", { eager: true, import: "defau
 		<link rel="icon" href="/favicon.ico" />
 
 		<title>{motd}</title>
-		<style>
-		    html { background-color: var(--c-100); }
-		</style>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<Panel />
 	</body>
+	<style>
+	    html { background-color: var(--c-100); }
+	</style>
 </html>
