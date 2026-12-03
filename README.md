@@ -8,6 +8,14 @@ read [[CLAUDE.md]]
 ## guide
 - css themes: each css file is a complete theme set, which replaces colors and behavior of default elements
 
+## atomic design
+https://atomicdesign.bradfrost.com/chapter-2/
+- atoms: `./src/components/atoms`
+- molecules: `./src/components/molecules`
+- organisms: `./src/components/organisms`
+- templates: `./src/layouts`
+- pages: `./src/pages`
+
 ## goals
 - a basic landing page in style of old web
 - text, lines, shaders and 88x31 only

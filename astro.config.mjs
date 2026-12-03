@@ -8,6 +8,15 @@ export default defineConfig({
   site: 'https://miku.website',
   base: '/',
   adapter: cloudflare(),
+  vite: {
+    css: {
+      preprocessorOptions: {
+        scss: {
+          additionalData: `@use "/src/styles/variables" as *;\n`,
+        },
+      },
+    },
+  },
   fonts: [
     {
       name: "PixelCode",

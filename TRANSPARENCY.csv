@@ -11,3 +11,6 @@ docs for url queries; astro vs vite docs scope,TRANSPARENCY.csv,no
 mdn refs read/write current url params,TRANSPARENCY.csv,no
 explain import.meta.glob eager/import/query options,TRANSPARENCY.csv,no
 window/location undefined: server vs client scope,TRANSPARENCY.csv,no
+scss global vars without per-block import; vite additionalData,TRANSPARENCY.csv,yes
+move index.scss to _variables.scss; inject via vite additionalData,astro.config.mjs;src/styles/_variables.scss;src/pages/index.astro,yes
+explain global scss rules vs scoped styles in astro,TRANSPARENCY.csv,yes
