@@ -25,9 +25,61 @@ if (r) { return r }
 
 		<title>{motd}</title>
 	</head>
-	<body>
+	<body class="center flex">
 		<Panel />
 	</body>
+	<style lang="scss" is:global>
+		*, *::before, *::after {
+            -webkit-font-smoothing: none;
+            -moz-osx-font-smoothing: grayscale;
+            font-smooth: never;
+            text-rendering: optimizeSpeed;
+            image-rendering: pixelated;
+            shape-rendering: crispEdges;
+		}
+
+	    * {
+			z-index: 0;
+		}
+
+		.wallpaper {
+		    z-index: -20 !important;
+		}
+
+		.background {
+		    z-index: -10 !important;
+		}
+
+		.mark { //anything that should stand out; like icons, graphics and primary actions
+		    filter: drop-shadow($drop1);
+		}
+
+	    .float { //layered on top; like bubbles, music players, tooltips, 3d hover elements
+			z-index: 10 !important;
+			filter: drop-shadow($drop2);
+		}
+
+	    .overlay { //rendered above all; like pop-ups, zoom-ins
+			z-index: 20 !important;
+			filter: drop-shadow($drop3);
+		}
+
+		.center {
+		    justify-content: center;
+			align-items: center;
+		}
+
+		.flex {
+		    display: flex;
+			flex: 1 1 50;
+			overflow: scroll;
+		}
+
+		.overflow {
+		    overflow: hidden;
+			text-overflow: clip;
+		}
+	</style>
 	<style lang="scss">
 	    html {
             background-color: $black;

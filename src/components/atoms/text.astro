@@ -1,0 +1,26 @@
+---
+import { Font } from "astro:assets";
+import type { HTMLAttributes } from "astro/types";
+type Props = HTMLAttributes<"p">;
+
+const { class: className, ...rest } = Astro.props;
+---
+<>
+    <head>
+        <Font cssVariable="--font-unifont" preload />
+    </head>
+    <p class:list={["text", className]} {...rest}>
+        <slot />
+    </p>
+    <style lang="scss">
+        .text {
+            display: inline-flex;
+            color: $white;
+            font-family: $unifont;
+            font-weight: 500;
+            font-variant-ligatures: normal;
+            font-variant-emoji: unicode;
+            margin: 0;
+        }
+    </style>
+</>

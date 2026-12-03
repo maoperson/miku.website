@@ -1,0 +1,34 @@
+---
+import type { HTMLAttributes } from "astro/types";
+type Props = HTMLAttributes<"div">;
+
+export enum Style {
+  OUTER_FULL = "block_full", // full outer border decoration
+  OUTER_HALF = "block_half", // half border decoration
+  INNER = "block_inner",
+}
+
+const { class: className, style, ...rest } = Astro.props;
+---
+
+<>
+    <div class:list={["flex", "block", style, className]} {...rest}>
+        <slot />
+    </div>
+    <style lang="scss">
+        .block {
+            flex-direction: column;
+            background-color: red;
+            width: 100%;
+            height: 100%;
+        }
+
+        .block_full {
+            background-color: green;
+        }
+
+        .block_inner {
+            border-radius: $cm;
+        }
+    </style>
+</>

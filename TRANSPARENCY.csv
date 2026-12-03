@@ -14,3 +14,7 @@ window/location undefined: server vs client scope,TRANSPARENCY.csv,no
 scss global vars without per-block import; vite additionalData,TRANSPARENCY.csv,yes
 move index.scss to _variables.scss; inject via vite additionalData,astro.config.mjs;src/styles/_variables.scss;src/pages/index.astro,yes
 explain global scss rules vs scoped styles in astro,TRANSPARENCY.csv,yes
+golden ratio padding scale; global no-antialias css snippet,-,yes
+calc snapped golden ratio $pl,-,yes
+explain astro fonts api usage in scss,-,yes
+explain extending astro component attrs (class/id passthrough),-,yes
