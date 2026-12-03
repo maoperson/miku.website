@@ -51,3 +51,8 @@ https://atomicdesign.bradfrost.com/chapter-2/
 - https://leash.me/
 - https://kuvii.me/
 - https://nukochannel.neocities.org/
+
+## todo
+- [] when text resizes: play animation to hide the pixel discoloration
+- [] when selecting text: make something cool
+- [] bold, italic and underline text all have _fancy_ passive animations and interactions
