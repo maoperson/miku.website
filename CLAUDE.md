@@ -8,7 +8,7 @@
 - file architecture refactoring is allowed
 - file content edits are prohibited, unless it regards imports, github (or similar) actions, file paths, shaders, `HANDOFF.md` or `TRANSPARENCY.csv`
 - imports and file paths dont count as code generation, when in combination with a refactor
-- each prompt must be annotated in a compact manner under `TRANSPARENCY.csv`
+- each prompt must be annotated in a compact manner under `TRANSPARENCY.csv`; do not include `TRANSPARENCY.csv` under scope
 - `TRANSPARENCY.csv` is append only; keep newlines at the end of the file
 - commit messages may be written if explicitly asked by user
 - dont end answer with next-step suggestions unless asked
