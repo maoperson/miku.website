@@ -15,15 +15,16 @@ _me__________________
 -->
 
 <>
-    <div id="panel" class="flex">
+    <Block style={Style.OUTER_FULL} id="panel" class="flex">
         <!--TODO: sidenav, main body, 88x31 scroll, noscript notice-->
-        <Block style={Style.OUTER_FULL} id="sidenav" />
-        <Block id="main" />
+        <Block style={Style.INNER} id="sidenav" />
+        <Block style={Style.INNER} id="main" />
+        <Block style={Style.INNER} id="badges" />
         <Text id="display-notice">
             your device or screen-size is not supported.<br>
             consider using another device to view the page
         </Text>
-    </div>
+    </Block>
     <style lang="scss">
         #panel {
             border: 1px dashed $white;
@@ -31,7 +32,8 @@ _me__________________
             height: 100%;
             padding: $pl;
             padding-inline: $pl;
-            flex-flow: wrap;
+            flex-flow: nowrap;
+            flex-direction: column;
 
             transition: 300ms cubic-bezier(0.23, 1, 0.320, 1);
         }
@@ -47,48 +49,64 @@ _me__________________
             align-items: center;
         }
 
-        @media (height < 740px) {
-            #panel {
-                border: 0;
-                padding: 0;
-            }
-
-            #panel > #sidenav, #main {
-                display: none !important;
-            }
-
-            #display-notice {
-                display: flex !important;
-
-            }
+        #sidenav { //top single line scroll nav
+            flex-direction: row;
+            flex-wrap: nowrap;
+            max-height: 100px;
         }
 
-        @media (width < $phone) {
+        @media (width < $phone) { //smaller than phone
             #panel {
                 max-width: 96.7%;
-                max-height: 97.7%;
+                max-height: 96%;
+            }
+
+            @media (height < 500px) or (width < 300px) { //not supported
+                #panel {
+                    border: 0;
+                    padding: 0;
+                }
+
+                #panel > #sidenav, #main {
+                    display: none !important;
+                }
+
+                #display-notice {
+                    display: flex !important;
+                }
             }
         }
 
-        @media (width >= $phone) {
+        @media (width >= $phone) { //phone or larger
             #panel {
                 max-width: 90%;
                 max-height: 90%;
             }
         }
 
-        @media (width >= $tablet) {
+        @media (width >= $tablet) { //tab or larger
             #panel {
                 max-width: 80%;
                 max-height: 80%;
             }
         }
 
-        @media (width >= $pc) {
+        @media (width >= $pc) { //pc or larger
             #panel {
-                max-width: 65%;
-                max-height: 65%;
+                max-width: 930px;
+                max-height: max(min(80%, 50rem), 18.75rem);
+                flex-direction: row;
+                flex-wrap: nowrap;
             }
-        }
+
+            #sidenav {
+                max-height: 100%;
+                max-width: 230px;
+            }
+
+            #main {
+                max-width: 100%;
+            }
+        } //TODO max width to a certain _panely_ style
     </style>
 </>
