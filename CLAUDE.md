@@ -14,6 +14,13 @@
 - dont end answer with next-step suggestions unless asked
 - you may generate files and code regarding github (or similar providers) actions
 
+## what counts as code generation
+- multi line code snippets (like, css, html, glsl, astro, etc)
+- configs do not count, even when fully generated (json, md, csv, etc)
+- one liners and small word snippets like `example.function(variable);` do not count
+please attribute which code got generated during the prompt;
+e.g., "css; html".
+
 ## use caveman skill
 every time a new session starts,
 invoke `caveman` with arg `ultra` and let the user know if it has been successfully used.
