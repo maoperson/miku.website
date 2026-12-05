@@ -1,6 +1,7 @@
 ---
 import Block, { Style } from "../components/atoms/block.astro";
 import Text from "../components/atoms/text.astro";
+import Fade from "../components/atoms/fade.astro";
 ---
 <!--
 main control panel;
@@ -17,9 +18,11 @@ _me__________________
 <>
     <Block style={Style.OUTER_FULL} id="panel" class="flex">
         <!--TODO: sidenav, main body, 88x31 scroll, noscript notice-->
-        <Block style={Style.INNER} id="sidenav" />
-        <Block style={Style.INNER} id="main" />
-        <Block style={Style.INNER} id="badges" />
+        <Block style={Style.OUTER_HALF} id="sidenav" class="fade" />
+        <div id="main_badges" class="flex">
+            <Block style={Style.INNER} id="main" />
+            <Block style={Style.INNER} id="badges" />
+        </div>
         <Text id="display-notice">
             your device or screen-size is not supported.<br>
             consider using another device to view the page
@@ -31,7 +34,7 @@ _me__________________
             width: 100%;
             height: 100%;
             padding: $pl;
-            padding-inline: $pl;
+            gap: $pm;
             flex-flow: nowrap;
             flex-direction: column;
 
@@ -50,9 +53,32 @@ _me__________________
         }
 
         #sidenav { //top single line scroll nav
+            background-color: blue;
             flex-direction: row;
             flex-wrap: nowrap;
             max-height: 100px;
+            border-bottom-right-radius: $cm;
+            border-bottom-left-radius: $cm;
+        }
+
+        #main_badges {
+            width: 100%;
+            height: 100%;
+            flex-direction: column;
+            gap: $ps;
+
+            #main {
+                background-color: yellow;
+                border-bottom-right-radius: $cs;
+                border-bottom-left-radius: $cs;
+            }
+
+            #badges {
+                max-height: 31px;
+                background-color: red;
+                border-top-right-radius: $cs;
+                border-top-left-radius: $cs;
+            }
         }
 
         @media (width < $phone) { //smaller than phone
@@ -67,7 +93,7 @@ _me__________________
                     padding: 0;
                 }
 
-                #panel > #sidenav, #main {
+                #sidenav, #main_badges {
                     display: none !important;
                 }
 
@@ -102,10 +128,20 @@ _me__________________
             #sidenav {
                 max-height: 100%;
                 max-width: 230px;
+                border-bottom-right-radius: $cm;
+                border-top-right-radius: $cm;
+                border-bottom-left-radius: $cs;
             }
 
             #main {
                 max-width: 100%;
+                border-bottom-right-radius: $cs;
+                border-bottom-left-radius: $cs;
+            }
+
+            #badges {
+                border-top-right-radius: $cs;
+                border-top-left-radius: $cs;
             }
         } //TODO max width to a certain _panely_ style
     </style>

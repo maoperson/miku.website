@@ -18,16 +18,13 @@ const { class: className, style, ...rest } = Astro.props;
     <style lang="scss">
         .block {
             flex-direction: column;
-            background-color: red;
             width: 100%;
             height: 100%;
-        }
-
-        .block_full {
-            background-color: green;
+            border-radius: $cs;
         }
 
         .block_inner {
+            //border: 1px thin $white;
             border-radius: $cm;
         }
     </style>
