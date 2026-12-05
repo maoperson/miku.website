@@ -18,3 +18,5 @@ golden ratio padding scale; global no-antialias css snippet,-,yes
 calc snapped golden ratio $pl,-,yes
 explain astro fonts api usage in scss,-,yes
 explain extending astro component attrs (class/id passthrough),-,yes
+explain css-only fade overlay via ::after / mask-image,-,yes
+debug fade.astro mask wrapper sizing + scoped selector in panel,-,-
